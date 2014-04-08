@@ -4,16 +4,22 @@
 * [Papers Referred BuildSummary](#Papers)
 
 <a name="Abstract"/>
-# Abstract #
+#Abstract
+
 The target-decoy database search strategy is widely accepted as a standard method for estimating the false discovery rate (FDR) of peptide identification, based on which peptide-spectrum matches (PSMs) from the target database are filtered. To improve the sensitivity of protein identification given a fixed accuracy (frequently defined by a protein FDR threshold), a post-processing procedure is often used that integrates results from different peptide search engines that had assayed the same dataset. In this work, we show that PSMs that are grouped by the precursor charge, the number of missed internal cleavage sites, the modification state, the numbers of protease termini and the proteins grouped by their unique peptide count should be filtered separately according to the given FDR. We also develop an iterative procedure to filter the PSMs and proteins simultaneously, according to the given FDR. Finally, we present a general framework to integrate the results from different peptide search engines using the same FDR threshold. Our method was tested with several shotgun proteomics datasets that were acquired by multiple LC/MS instruments from two different biological samples. The results showed a satisfactory performance. 
 
 <a name="Citation">
-# Citation #
+#Citation
+
 Sheng Q, Dai J, Wu Y, Tang H, Zeng R: BuildSummary: Using a Group-Based Approach To Improve the Sensitivity of Peptide/Protein Identification in Shotgun Proteomics. J Proteome Res 2012, 11(3):1494-1502. [[pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22217156)]
 
 <a name="Usage">
-# Usage #
+#Usage
+
+###1 Tool Location
 ProteomicsTools -> Summary -> BuildSummary-A general framework for assembling protein identifications
+
+###2 Main Interface
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/buildsummary/overview.png)
 
@@ -59,6 +65,7 @@ ProteomicsTools -> Summary -> BuildSummary-A general framework for assembling pr
 
     ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/buildsummary/DatasetSettingMascot.png)
     **Figure 2** Mascot configuration
+
 36. Filtering PSMs by score before FDR filtering
 37. Filtering PSMs by expect value before FDR filtering
 38. Mascot dat file list
@@ -69,12 +76,14 @@ ProteomicsTools -> Summary -> BuildSummary-A general framework for assembling pr
 
     ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/buildsummary/DatasetSettingXTandem.png)
     **Figure 3** XTandem configuration
+
 43. Ignore anticipated cleavage site : if the number of internal miss cleavage sites of the PSM is larger than user-defined search parameter, the PSM will be assumpted as anticipated and be removed.
 44. Find Source : find the spectrum file used to do database searching from xml file.
 45. Rename Xml : rename the xml file based on source file.
 
 <a name="Papers"/>
-# Papers Referred BuildSummary #
+#Papers Referred BuildSummary
+
 1.	Zhou J, Zhang Y, Qi J, Chi Y, Fan B, Yu JQ, Chen Z: E3 Ubiquitin Ligase CHIP and NBR1-Mediated Selective Autophagy Protect Additively against Proteotoxicity in Plant Stress Responses. PLoS Genet 2014, 10(1):e1004116.
 2.	Zhang WJ, Zhang WG, Zhang PY, Cao XM, He AL, Chen YX, Gu LF: The expression and functional characterization associated with cell apoptosis and proteomic analysis of the novel gene MLAA-34 in U937 cells. Oncology reports 2013, 29(2):491-506.
 3.	Sun D, Zhang H, Guo D, Sun A, Wang H: Shotgun proteomic analysis of plasma from dairy cattle suffering from footrot: characterization of potential disease-associated factors. PLoS One 2013, 8(2):e55973.

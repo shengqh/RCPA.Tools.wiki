@@ -12,95 +12,98 @@
 	    * [Compund Mode](#svcompoundmode)
 
 <a name="Abstract"/>
-# Abstract #
+#Abstract
+
 With high sensitivity and reproducibility, selected reaction monitoring (SRM) has become increasingly popular in proteome research for targeted quantification of low abundance proteins and post translational modification. SRM is also well accepted in other mass-spectrometry based research areas such as lipidomics and metabolomics, which necessitates the development of easy-to-use software for both post-acquisition SRM data analysis and quantification result validation. Here, we introduce a software tool SRMBuilder, which can automatically parse SRM data in multiple file formats, assign transitions to compounds, match light/heavy transition/compound pairs and provide a user-friendly graphic interface to manually validate the quantification result at transition/compound/sample level. SRMBuilder will greatly facilitate processing of the post-acquisition data files and validation of quantification result for SRM. 
 
 <a name="Citation">
-# Citation #
+#Citation
+
 1.	Sheng Q, Wu C, Su Z, Zeng R: SRMBuilder: a user-friendly tool for selected reaction monitoring data analysis. Journal of bioinformatics and computational biology 2011, 9 Suppl 1:51-62.
  [[pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22144253)]
 
 <a name="Usage">
-# Usage #
+#Usage
+
+###1 Tool Location
 ProteomicsTools -> Quantification -> SRMBuilder
 
 <a name="SRMDistiller">
-### SRMDistiller ###
+###2 SRMDistiller
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/srmdistiller.png)
     **Figure 1** Overview of SRMBuilder.
 
 <a name="sdglobal">
-
-    Global parameters
+####2.1 Global parameters
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/globalparameters.png)
    **Figure 2** Global parameters.
 
-1. Smooth peak using Savitzky Golay 5 point algorithm : the original chromatograph will be smoothed using Savitzky Golay 5 point algorithm.
-2. Deduct base line for ratio calculation : all ion in scan will deduct baseline first, then be used to calculate the ratio. Also, the linear regression model will be asked to pass the original point ([0,0]).
-3. Calculate ratio by area: the ratio will be calculated by area. Otherwise, the ratio from linear regression will be used.
-4. Calculate base line (noise) from the lowest X percent of whole chromatograph.
+- Smooth peak using Savitzky Golay 5 point algorithm : the original chromatograph will be smoothed using Savitzky Golay 5 point algorithm.
+- Deduct base line for ratio calculation : all ion in scan will deduct baseline first, then be used to calculate the ratio. Also, the linear regression model will be asked to pass the original point ([0,0]).
+- Calculate ratio by area: the ratio will be calculated by area. Otherwise, the ratio from linear regression will be used.
+- Calculate base line (noise) from the lowest X percent of whole chromatograph.
 
 <a name="sdpp">
-
-	Peak Picking
+####2.2 Peak Picking
   
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/peakpicking.png)
     **Figure 3** Peak picking parameters.
   
-1. By baseline (noise) : A scan is initialized as valid whose product ion intensity is larger than X folds of base line.
-2. By highest peak : For the data without consistent base line, a scan is initialized as valid whose product ion intensity is larger than X percentage of highest ion.
+- By baseline (noise) : A scan is initialized as valid whose product ion intensity is larger than X folds of base line.
+- By highest peak : For the data without consistent base line, a scan is initialized as valid whose product ion intensity is larger than X percentage of highest ion.
 
 <a name="sdgrouping">
-
-	Transition Grouping
+####2.3 Transition Grouping
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/grouping.png)
     **Figure 4** Transition groups parameters.
 
-1. Precursor/Product ion m/z tolerance (da) : The tolerance used to match actual precursor/product ion to predefined precursor/product ion.
-2. Maximum light/heavy precursor m/z distance (da) : It was used to limit the light/heavy transition lookup procedure when grouping by real data.
-3. Grouping by pre-defined SRM transition file: Matching actual data with predefined transition file. Currently ATAQS format is recommended, sample.
-4. Retention time tolerance: the tolerance used to match actual transition with predefined transition.
-5. Decoy pattern: the decoy pattern defined at object name in predefined file, which indecates that corresponding transition entry is decoy transition.
-6. Grouping by real data: if user doesn't know the predefinition of transitions, user can try this option to pair/assemble transitions/compounds automatically.
+- Precursor/Product ion m/z tolerance (da) : The tolerance used to match actual precursor/product ion to predefined precursor/product ion.
+- Maximum light/heavy precursor m/z distance (da) : It was used to limit the light/heavy transition lookup procedure when grouping by real data.
+- Grouping by pre-defined SRM transition file: Matching actual data with predefined transition file. Currently ATAQS format is recommended, sample.
+- Retention time tolerance: the tolerance used to match actual transition with predefined transition.
+- Decoy pattern: the decoy pattern defined at object name in predefined file, which indecates that corresponding transition entry is decoy transition.
+- Grouping by real data: if user doesn't know the predefinition of transitions, user can try this option to pair/assemble transitions/compounds automatically.
 
 <a name="sdfilter">
-
-	Filter criteria
+####2.4 Filter criteria
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/filter.png)
     **Figure 5** Filter parameters.
 
-1. minimum signal to noise: only the transition whose S/N of both light and heavy transitions are larger than tolerance is valid.
-2. linear regression correlation coefficient tolerance: a valid transition pair should have high correlation coefficient
-3. minimum valid scan count: the minimum scan count that a valid transition should contain.
-4. minimum valid transition pair : for large scale transition experimental, one compound may contains multiple transitions. The tolerance is used to validate the compound.
+- minimum signal to noise: only the transition whose S/N of both light and heavy transitions are larger than tolerance is valid.
+- linear regression correlation coefficient tolerance: a valid transition pair should have high correlation coefficient
+- minimum valid scan count: the minimum scan count that a valid transition should contain.
+- minimum valid transition pair : for large scale transition experimental, one compound may contains multiple transitions. The tolerance is used to validate the compound.
 
 <a name="SRMValidator">
-### SRMValidator ###
+###3 SRMValidator
 
 <a name="svfilemode">
+####3.1 File Mode
 
-	File Mode
+It is used to validate transitions/compounds in each file. Based on chromatograph, user can easier distinglish the correct elution time window from noise. Even wrong elution time window is selected, user can manually adjust the elution time window by selecting correct range in chromatograph using mouse left button, clicking "Set Selected Scans Valid" at popup menu. All other transitions in same compound will be synthesized simultaneously.
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/validator_filemode.png)
 
-**Figure 6** Interface of SRMValidator file mode. It is used to validate transitions/compounds in each file. Based on chromatograph, user can easier distinglish the correct elution time window from noise. Even wrong elution time window is selected, user can manually adjust the elution time window by selecting correct range in chromatograph using mouse left button, clicking "Set Selected Scans Valid" at popup menu. All other transitions in same compound will be synthesized simultaneously.
+**Figure 6** Interface of SRMValidator file mode. 
 
 <a name="svtransitionmode">
+####3.2 Transition Mode
 
-	Transition Mode
+It is used to validate individual transition by chromatograph and linear correlation image. The elution time window can be adjustment in this chromatograph. And all other transitions in same compound will be synthesized simultaneously too.
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/validator_filemode_transition.png)
 
-**Figure 7** Interface of SRMValidator transition mode. It is used to validate individual transition by chromatograph and linear correlation image. The elution time window can be adjustment in this chromatograph. And all other transitions in same compound will be synthesized simultaneously too.
+**Figure 7** Interface of SRMValidator transition mode. 
 
 <a name="svcompoundmode">
+####3.3 Compound Mode
 
-	Compound Mode
+It is used to validate compound/transition cross multiple samples. Based on elution time windows of same transition in multiple samples, user may determinate correct elution time window and correct the wrong identifications. Also, user can select correct compound quantification result and output them only.
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/srmbuilder/validator_compoundmode.png)
 
-**Figure 8** Interface of SRMValidator compound mode. It is used to validate compound/transition cross multiple samples. Based on elution time windows of same transition in multiple samples, user may determinate correct elution time window and correct the wrong identifications. Also, user can select correct compound quantification result and output them only.
+**Figure 8** Interface of SRMValidator compound mode. 
