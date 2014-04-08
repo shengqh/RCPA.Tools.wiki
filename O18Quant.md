@@ -1,5 +1,7 @@
 * [Abstract](#Abstract)
 * [Usage](#Usage)
+    * [O18 Quantification calculator](#Calculator)
+    * [O18 Summary Viewer](#Validation)
 
 <a name="Abstract"/>
 # Abstract #
@@ -9,6 +11,9 @@ Proteolytic 18O-labeling has been widely used in quantitative proteomics since i
 # Usage #
 ProteomicsTools -> Quantification -> O18
 
+<a name="Calculator">
+###O18 Quantification Calculator###
+ 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/Figure1.png)
 
 **Figure 1,** O18 Quantification calculator. The interface is used to calculate peptide/protein relative ratio automatically
@@ -20,6 +25,11 @@ ProteomicsTools -> Quantification -> O18
 5. Precursor PPM tolerance: the precursor mass tolerance used to check if observed ion in full scan should be considered as corresponding 16O/18O ion.
 6. Scan range: limit scans for computation to limited range of all candidate/detected scans.
 7. Post digestion labelling: if the expermental uses post-digestion labelling approach.
+
+<a name="Validation">
+###O18 Quantification Summary Viewer###
+
+    Main Interface
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/Figure2.png)
 
@@ -40,6 +50,8 @@ ProteomicsTools -> Quantification -> O18
 * D: top graph indicates the calculated 16O, 18O1 and 18O2 abundances of the peptide currently focused in  all candidate scans, and the bottom graph indicates the mass distance between observed 16O, 18O1 and 18O2 ion and their theoretical ions. The blue area of top graph of D means those scans will be used in ratio calculation.
 * Single click the point of protein or peptide in the graph will make that protein/peptide focused. Double click the point of a peptide will show peptide validation interface for that peptide.
 
+    Peptide Validation Interface
+
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/peptidevalidation.png)
 
 **Figure 4,** Validation interface for individual peptide. 
@@ -51,8 +63,9 @@ ProteomicsTools -> Quantification -> O18
 * Bottom left graph is the observed peaks in the scan focused at middle left table. Theoretical peaks that matched with observed ion are drawn as red solid lines and theoretical peaks that unmatched with observed ion are drawn as as red dot lines.
 * Bottom right graph is identical to bottom graph of Figure 3(D). User can also perform range selection as in middle right graph.  
   
+    View/Export Configuration Interface
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/view.png)
 
-**Figure 4,** Validation interface for individual peptide. 
+**Figure 5,** Configuration interface for view and export. 
 
