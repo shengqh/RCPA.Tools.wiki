@@ -4,46 +4,57 @@ ProteomicsTools Software Suite
   * [BuildSummary](#BuildSummary) [[Full documents](BuildSummary)]
   * [SRMBuilder](#SRMBuilder) [[Full documents](SRMBuilder)]
   * [O18Quant](#O18Quant) [[Full documents](O18Quant)]
-* [Download and install](#download)
+* [Prerequisites](#Prerequisites)
+* [Installation](#Installation)
 * [Citation](#Citation)
 * [Changes](#changes)
 
 <a name="Introduction"/>
 #Introduction
+
 ProteomicsTools software suite contains a bunch of tools used in proteomics research, from identification result parsing to quantification, modification, et. al.
 
 Currently, there are three major softwares with full documents:
+
 <a name="BuildSummary">
-* **BuildSummary** [[Full documents](BuildSummary)] :
+- **BuildSummary** [[Full documents](BuildSummary)] :
 The target-decoy database search strategy is widely accepted as a standard method for estimating the false discovery rate (FDR) of peptide identification, based on which peptide-spectrum matches (PSMs) from the target database are filtered. To improve the sensitivity of protein identification given a fixed accuracy (frequently defined by a protein FDR threshold), a post-processing procedure is often used that integrates results from different peptide search engines that had assayed the same dataset. In this work, we show that PSMs that are grouped by the precursor charge, the number of missed internal cleavage sites, the modification state, the numbers of protease termini and the proteins grouped by their unique peptide count should be filtered separately according to the given FDR. We also develop an iterative procedure to filter the PSMs and proteins simultaneously, according to the given FDR. Finally, we present a general framework to integrate the results from different peptide search engines using the same FDR threshold. Our method was tested with several shotgun proteomics datasets that were acquired by multiple LC/MS instruments from two different biological samples. The results showed a satisfactory performance. 
 
 <a name="SRMBuilder">
-* **SRMBuilder** [[Full documents](SRMBuilder)] :
+- **SRMBuilder** [[Full documents](SRMBuilder)] :
 With high sensitivity and reproducibility, selected reaction monitoring (SRM) has become increasingly popular in proteome research for targeted quantification of low abundance proteins and post translational modification. SRM is also well accepted in other mass-spectrometry based research areas such as lipidomics and metabolomics, which necessitates the development of easy-to-use software for both post-acquisition SRM data analysis and quantification result validation. Here, we introduce a software tool SRMBuilder, which can automatically parse SRM data in multiple file formats, assign transitions to compounds, match light/heavy transition/compound pairs and provide a user-friendly graphic interface to manually validate the quantification result at transition/compound/sample level. SRMBuilder will greatly facilitate processing of the post-acquisition data files and validation of quantification result for SRM. 
 
 <a name="O18Quant">
-* **O18Quant** [[Full documents](O18Quant)] : Proteolytic 18O-labeling has been widely used in quantitative proteomics since it can uniformly label all peptides from different kind of proteins. There have been multiple algorithms and tools developed over the last few years to analyze high-resolution proteolytic 16O/18O labeled mass spectraanalyze high-resolution proteolytic 18O-labeled mass spectra. We have developed a software tool: O18Quant, which addresses two major issues in the previous developed tools.  First, O18Quant uses robust linear model (RLM) for peptide-to-protein ratio estimation. RLM can minimize the effect of outliers instead of iteratively removing them which is a common practice in other approaches. Second, the existing approaches lack applicable implementation which O18Quant is implemented using C# under Microsoft .net framework and R. It automatically calculates the peptide/protein relative ratio and provides a friendly graphic user interface (GUI) which allows the user to manually validate the quantification result at scan, peptide and protein levels. The intuitive GUI O18Quant can greatly enhance the user’s visualization and understanding of the data analysis. 
+- **O18Quant** [[Full documents](O18Quant)] : Proteolytic 18O-labeling has been widely used in quantitative proteomics since it can uniformly label all peptides from different kind of proteins. There have been multiple algorithms and tools developed over the last few years to analyze high-resolution proteolytic 16O/18O labeled mass spectraanalyze high-resolution proteolytic 18O-labeled mass spectra. We have developed a software tool: O18Quant, which addresses two major issues in the previous developed tools.  First, O18Quant uses robust linear model (RLM) for peptide-to-protein ratio estimation. RLM can minimize the effect of outliers instead of iteratively removing them which is a common practice in other approaches. Second, the existing approaches lack applicable implementation which O18Quant is implemented using C# under Microsoft .net framework and R. It automatically calculates the peptide/protein relative ratio and provides a friendly graphic user interface (GUI) which allows the user to manually validate the quantification result at scan, peptide and protein levels. The intuitive GUI O18Quant can greatly enhance the user’s visualization and understanding of the data analysis. 
 
-<a name="download"/>
-# Download and install #
-You can download the execute software from [RCPA.Tools](https://github.com/shengqh/RCPA.Tools/releases) or download following sources and compile them in Visual Studio:
-[SQH.Lib](https://github.com/shengqh/SQH.Lib/)
-[RCPA.Core](https://github.com/shengqh/RCPA.Core/)
-[RCPA.Proteomics](https://github.com/shengqh/RCPA.Proteomics/)
-[RCPA.Tools](https://github.com/shengqh/RCPA.Tools/)
 
+#Prerequisites
 Two libraries are required for executing the software:	
-* [MSFileReader library](http://sjsupport.thermofinnigan.com/public/detail.asp?id=703)
-* [dotNET Platform 4.0] (http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=17718)
+- [MSFileReader library](http://sjsupport.thermofinnigan.com/public/detail.asp?id=703)
+- [dotNET Platform 4.0] (http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=17718)
+
+<a name="Installation"/>
+#Installation
+###Binary File
+Both 64bit version and 32bit version are provided in [github](https://github.com/shengqh/RCPA.Tools/releases). Download the file and decompress it to any folder you want, run ProteomicsTools.exe and have fun.
+
+###Source
+The c# source code is also provided at following repositories. Visual Studio 2012 is recommended for compilation.
+
+- [SQH.Lib](https://github.com/shengqh/SQH.Lib/)
+- [RCPA.Core](https://github.com/shengqh/RCPA.Core/)
+- [RCPA.Proteomics](https://github.com/shengqh/RCPA.Proteomics/)
+- [RCPA.Tools](https://github.com/shengqh/RCPA.Tools/)
 
 <a name="Citation"/>
-# Citation #
-* Sheng Q, Dai J, Wu Y, Tang H, Zeng R: BuildSummary: using a group-based approach to improve the sensitivity of peptide/protein identification in shotgun proteomics. J Proteome Res 2012, 11(3):1494-1502.
-* Sheng Q, Wu C, Su Z, Zeng R: SRMBuilder: a user-friendly tool for selected reaction monitoring data analysis. Journal of bioinformatics and computational biology 2011, 9 Suppl 1:51-62.
+#Citation
+
+- Sheng Q, Dai J, Wu Y, Tang H, Zeng R: BuildSummary: using a group-based approach to improve the sensitivity of peptide/protein identification in shotgun proteomics. J Proteome Res 2012, 11(3):1494-1502.
+- Sheng Q, Wu C, Su Z, Zeng R: SRMBuilder: a user-friendly tool for selected reaction monitoring data analysis. Journal of bioinformatics and computational biology 2011, 9 Suppl 1:51-62.
 
 
 <a name="Changes"/>
-# Changes #
+#Changes
 
 2014/02/28 Version 3.4.9
 Enhanced: O18 quantification summary viewer.
