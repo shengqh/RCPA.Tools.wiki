@@ -41,10 +41,10 @@ Both 64bit version and 32bit version are provided in [github](https://github.com
 ###Source
 The c# source code is also provided at following repositories. Visual Studio 2012 is recommended for compilation.
 
-- [SQH.Lib](https://github.com/shengqh/SQH.Lib/)
-- [RCPA.Core](https://github.com/shengqh/RCPA.Core/)
-- [RCPA.Proteomics](https://github.com/shengqh/RCPA.Proteomics/)
-- [RCPA.Tools](https://github.com/shengqh/RCPA.Tools/)
+- [SQH.Lib](https://github.com/shengqh/SQH.Lib/) : C# libraries required by other projects
+- [RCPA.Core](https://github.com/shengqh/RCPA.Core/) : Source code of GUI and utilities.
+- [RCPA.Proteomics](https://github.com/shengqh/RCPA.Proteomics/) : Source code of proteomics utilities and tools.
+- [RCPA.Tools](https://github.com/shengqh/RCPA.Tools/) : Source code of Proteomics Tool Suite interface.
 
 <a name="Citation"/>
 #Citation
