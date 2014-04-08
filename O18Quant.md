@@ -26,10 +26,11 @@ ProteomicsTools -> Quantification -> O18
 6. Scan range: limit scans for computation to limited range of all candidate/detected scans.
 7. Post digestion labelling: if the expermental uses post-digestion labelling approach.
 
+---
 <a name="Validation">
 ###O18 Quantification Summary Viewer###
 
-    Main Interface
+####Main Interface####
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/Figure2.png)
 
@@ -50,7 +51,7 @@ ProteomicsTools -> Quantification -> O18
 * D: top graph indicates the calculated 16O, 18O1 and 18O2 abundances of the peptide currently focused in  all candidate scans, and the bottom graph indicates the mass distance between observed 16O, 18O1 and 18O2 ion and their theoretical ions. The blue area of top graph of D means those scans will be used in ratio calculation.
 * Single click the point of protein or peptide in the graph will make that protein/peptide focused. Double click the point of a peptide will show peptide validation interface for that peptide.
 
-    Peptide Validation Interface
+####Peptide Validation Interface####
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/peptidevalidation.png)
 
@@ -63,9 +64,16 @@ ProteomicsTools -> Quantification -> O18
 * Bottom left graph is the observed peaks in the scan focused at middle left table. Theoretical peaks that matched with observed ion are drawn as red solid lines and theoretical peaks that unmatched with observed ion are drawn as as red dot lines.
 * Bottom right graph is identical to bottom graph of Figure 3(D). User can also perform range selection as in middle right graph.  
   
-    View/Export Configuration Interface
+####View/Export Configuration Interface####
+Headers of both protein and peptide can be designed by click "View" button in main interface. Columns of protein/peptide can be included/excluded from main interface and exported files simultaneously. Reorder of columns is also supported.  
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/view.png)
 
 **Figure 5,** Configuration interface for view and export. 
 
+####Export Validated File####
+
+![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/export.png)
+
+**Figure 6,** Export option configuration interface.
+ 
