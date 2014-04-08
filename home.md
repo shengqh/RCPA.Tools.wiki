@@ -1,9 +1,9 @@
 ProteomicsTools Software Suite
 ==
 * [Introduction](#Introduction)
-  * [BuildSummary](#BuildSummary)
-  * [SRMBuilder](#SRMBuilder)
-  * [O18Quant](#O18Quant)
+  * [BuildSummary](#BuildSummary) [[Full documents](BuildSummary)]
+  * [SRMBuilder](#SRMBuilder) [[Full documents](SRMBuilder)]
+  * [O18Quant](#O18Quant) [[Full documents](O18Quant)]
 * [Download and install](#download)
 * [Citation](#Citation)
 * [Changes](#changes)
