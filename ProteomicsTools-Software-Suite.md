@@ -1,5 +1,3 @@
-ProteomicsTools Software Suite
-==============================
 * [Introduction](#Introduction)
   * [BuildSummary](#BuildSummary)
   * [SRMBuilder](#SRMBuilder)
