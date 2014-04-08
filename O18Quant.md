@@ -77,3 +77,4 @@ Headers of both protein and peptide can be designed by click "View" button in ma
 
 **Figure 6,** Export option configuration interface.
  
+Validated quantification result can be exported to single file or multiple files. Here, single file means all protein/peptide/scan quantification result will be exported to same file. Multiple file means that two files will be exported, one contains protein quantification result and one contains peptide/scan quantification result. 
