@@ -9,6 +9,6 @@ Proteolytic 18O-labeling has been widely used in quantitative proteomics since i
 # Usage #
 ProteomicsTools -> Quantification -> O18
 
-![](https://raw.github.com/wiki/shengqh/RCPA.Tools/buildsummary/overview.png)
+![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/Figure1.png)
 
-**Figure 1** Overview of BuildSummary
+**Figure 1** O18 Quantification calculator. The interface is used to calculate peptide/protein relative ratio automatically.
