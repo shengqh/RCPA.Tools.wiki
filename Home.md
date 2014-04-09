@@ -55,6 +55,10 @@ The c# source code is also provided at following repositories. Visual Studio 201
 <a name="Changes"/>
 #Changes
 
+2014/04/09 Version 3.5.0
+Enhanced: O18 Quantification Calculator v1.1.5.
+Enhanced: O18 Quantification Summary Viewer v1.4.5.
+
 2014/02/28 Version 3.4.9
 Enhanced: O18 quantification summary viewer.
 
