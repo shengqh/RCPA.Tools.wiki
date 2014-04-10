@@ -53,7 +53,7 @@ ProteomicsTools -> Quantification -> O18
 
 ![](https://raw.github.com/wiki/shengqh/RCPA.Tools/o18quant/summary_viewer_graphs.png)
 
-**Figure 3,** O18 Quantification Summary Viewer. The interface is used to validate the quantification result at protein/peptide/scan level. 
+**Figure 3,** Detailed description of right four tabs in O18 Quantification Summary Viewer. 
 
 - A: top graph is an scatter plot of all proteins and bottom graph MA plot of all proteins. Red point indicates the protein currently focused. 
 - B: top graph is an scatter plot of all peptides and bottom graph MA plot of all peptides. Red points indicate the corresponding peptides of the protein currently focused and blue point indicates the peptide currently focused. 
