@@ -55,11 +55,11 @@ ProteomicsTools -> Quantification -> O18
 
 **Figure 3,** Detailed description of right four tabs in O18 Quantification Summary Viewer. 
 
-- A: top graph is an scatter plot of all proteins and bottom graph MA plot of all proteins. Red point indicates the protein currently focused. 
-- B: top graph is an scatter plot of all peptides and bottom graph MA plot of all peptides. Red points indicate the corresponding peptides of the protein currently focused and blue point indicates the peptide currently focused. 
-- C: top graph is the scatter plot of all corresponding peptides and bottom graph is the scatter plot of all corresponding scans of the protein currently focused. 
-- D: top graph indicates the calculated 16O, 18O1 and 18O2 abundances of the peptide currently focused in  all candidate scans, and the bottom graph indicates the mass distance between observed 16O, 18O1 and 18O2 ion and their theoretical ions. The blue area of top graph of D means those scans will be used in ratio calculation.
-- Single click the point of protein or peptide in the graph will make that protein/peptide focused. Double click the point of a peptide will show peptide validation interface for that peptide.
+- A: top graph is a scatter plot of all proteins and bottom graph is a MA plot of all proteins. Red point indicates the protein currently focused. 
+- B: top graph is a scatter plot of all peptides and bottom graph is a MA plot of all peptides. Red points indicate the corresponding peptides of the protein currently focused and blue point indicates the peptide currently focused. 
+- C: top graph is a scatter plot of all corresponding peptides and bottom graph is a scatter plot of all corresponding scans of the protein currently focused. 
+- D: top graph indicates the calculated 16O, 18O(1) and 18O(2) abundances of the peptide currently focused in  all candidate scans, and the bottom graph indicates the mass distance between observed 16O, 18O(1) and 18O(2) ions and their theoretical ions. The blue area of the top graph of D means those scans are used in ratio calculation.
+- Single clicking the point of protein or peptide in the graph will make that protein/peptide focused. Double clicking the point of a peptide will show peptide validation interface for that peptide.
 
 <a name="Peptide">
 ####3.2 Peptide Validation Interface
