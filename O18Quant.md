@@ -2,6 +2,7 @@
 * [Usage](#Usage)
     * [O18 Quantification calculator](#Calculator)
     * [O18 Summary Viewer](#Validation)
+	    * [Tool Location](#Location)
 	    * [Main Interface](#Main)
 	    * [Peptide Validation Interface](#Peptide)
 	    * [View/Export Configuration Interface](#View)
@@ -15,6 +16,7 @@ Proteolytic 18O-labeling has been widely used in quantitative proteomics since i
 <a name="Usage">
 #Usage
 
+<a name="Location">
 ###1. Tool Location
 
 ProteomicsTools -> Quantification -> O18
