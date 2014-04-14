@@ -55,6 +55,9 @@ The c# source code is also provided at following repositories. Visual Studio 201
 <a name="Changes"/>
 #Changes
 
+2014/04/14 Version 3.5.1
+Enhanced: O18 Quantification Calculator v1.1.6, O18 Quantification Summary Viewer v1.4.6: generating temporary files into "detailed" directory other than with final summary file. 
+
 2014/04/09 Version 3.5.0
 Enhanced: O18 Quantification Calculator v1.1.5.
 Enhanced: O18 Quantification Summary Viewer v1.4.5.
