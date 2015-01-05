@@ -61,6 +61,11 @@ The c# source code is also provided at following repositories. Visual Studio 201
 <a name="Changes"/>
 #Changes
 
+2015/01/05 Version 3.8.4
+New: Isobaric Labeling Experimental Design Builder: Setup experimental category information and refernce channels which will be used in quantification.
+New: Isobaric Labeling Peptide Statistic Builder: Quantify peptides.
+Enhanced: Isobaric Labeling Protein Statistic Builder: The protein intensity of sample channels in final resuult will be normalized by refernece channel.
+
 2014/12/30 Version 3.8.3
 Bugfix: BuildSummary 7.1.2: Theoretical mass and experimental mass parsing error in MzIdent format, MSGF and MyriMatch will be affected.
 
