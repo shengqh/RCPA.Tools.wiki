@@ -5,6 +5,7 @@ ProteomicsTools Software Suite
   * [SRMBuilder](#SRMBuilder) [[Full documents](SRMBuilder)]
   * [O18Quant](#O18Quant) [[Full documents](O18Quant)]
   * [TurboRaw2MGF](#TurboRaw2MGF) [[Full documents](TurboRaw2MGF)]
+  * [Isobaric Labeling Quantification Suite](IsobaricQuant)
 * [Prerequisites](#Prerequisites)
 * [Installation](#Installation)
 * [Citation](#Citation)
