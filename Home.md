@@ -67,6 +67,8 @@ The c# source code is also provided at following repositories. Visual Studio 201
 
 <a name="Changes"/>
 #Changes
+- 2016/08/14 Version 4.1.0
+ 1. Enhanced: Deuterium Calculator. Calculate ratio consistant at protein level.
 - 2016/08/02 Version 4.0.18
  1. Enhanced: Deuterium Calculator. Support both peptide and protein level calculation based on time point definition. Median value will be used for each time point.
 - 2016/07/26 Version 4.0.17
